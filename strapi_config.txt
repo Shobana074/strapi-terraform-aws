@@ -1,0 +1,4 @@
+# Simulated Strapi config
+database: sqlite
+host: localhost
+port: 1337

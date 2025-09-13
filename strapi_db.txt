@@ -1,0 +1,3 @@
+# Simulated Strapi database
+type: sqlite
+path: ./strapi_db.sqlite
